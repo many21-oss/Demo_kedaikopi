@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- GANTI DATA: Nama Kedai Kopi pada Title -->
+  <title>Kopi Rupa — Kopi Susu Lokal & Ruang Kerja Nyaman</title>
+  
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Menghubungkan ke file CSS eksternal -->
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header>
+    <div class="container nav-wrapper">
+      <!-- GANTI DATA: Nama Kedai Kopi -->
+      <a href="#" class="brand-logo">☕ Kopi Rupa</a>
+
+      <nav class="nav-links">
+        <a href="#menu">Menu Kami</a>
+        <a href="#lokasi">Lokasi & Jam Buka</a>
+        <a href="#pesan">Pesan Online</a>
+      </nav>
+
+      <!-- GANTI DATA: Nomor WhatsApp (format 628xxx) -->
+      <a href="https://wa.me/6281234567890?text=Halo%20Kopi%20Rupa,%20saya%20ingin%20reservasi%20meja%20/%20pesan%20kopi." target="_blank" class="btn btn-primary">
+        Reservasi / Order
+      </a>
+    </div>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <!-- GANTI DATA: Tagline / Konsep Singkat -->
+        <span class="hero-badge">Kopi Susu Lokal & Ruang Kerja Nyaman</span>
+        <h1>Seduhan Hangat untuk Setiap Cerita & Produktivitasmu.</h1>
+        <p>
+          Nikmati racikan biji kopi pilihan nusantara dengan suasana ruang yang tenang, pencahayaan hangat, dan sajian pendamping buatan dapur sendiri.
+        </p>
+        <div class="hero-cta-group">
+          <a href="#menu" class="btn btn-primary">Lihat Daftar Menu</a>
+          <!-- GANTI DATA: Link Google Maps Kedai -->
+          <a href="https://maps.google.com" target="_blank" class="btn btn-outline">📍 Petunjuk Arah</a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrapper">
+        <!-- GANTI FOTO: Ganti URL Unsplash di bawah dengan foto utama suasana kafe atau signature coffee Anda -->
+        <img 
+          src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1000&q=80" 
+          alt="Suasana hangat interior kedai kopi"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= QUICK INFO BAR ================= -->
+  <section class="quick-info">
+    <div class="container info-grid">
+      <div class="info-item">
+        <div class="info-icon">🕒</div>
+        <div>
+          <h4>Jam Operasional</h4>
+          <!-- GANTI DATA: Jam Buka -->
+          <p>Senin – Minggu: 08.00 – 22.00 WIB</p>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <div class="info-icon">📍</div>
+        <div>
+          <h4>Alamat Kedai</h4>
+          <!-- GANTI DATA: Alamat Lengkap -->
+          <p>Jl. Melawai Raya No. 18, Kebayoran Baru, Jakarta Selatan</p>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <div class="info-icon">🛵</div>
+        <div>
+          <h4>Tersedia di Aplikasi</h4>
+          <p>GoFood • GrabFood • ShopeeFood</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MENU SECTION ================= -->
+  <section id="menu" class="menu-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Menu Pilihan Kami</h2>
+        <p>Diseduh segar setiap hari menggunakan biji kopi lokal pilihan dan bahan baku berkualitas.</p>
+      </div>
+
+      <!-- Tombol Filter Kategori -->
+      <div class="menu-tabs" id="menuTabs">
+        <button class="tab-btn active" data-category="all">Semua Menu</button>
+        <button class="tab-btn" data-category="coffee">Coffee</button>
+        <button class="tab-btn" data-category="non-coffee">Non-Coffee</button>
+        <button class="tab-btn" data-category="snacks">Snacks & Pastry</button>
+      </div>
+
+      <!-- Container Kartu Menu (Di-render otomatis oleh index.js) -->
+      <div class="menu-grid" id="menuGrid"></div>
+    </div>
+  </section>
+
+  <!-- ================= LOKASI & PEMESANAN ================= -->
+  <section id="lokasi" class="location-section">
+    <div class="container location-grid">
+      <div>
+        <h2 class="location-title">Mampir & Nikmati Suasananya</h2>
+        <!-- GANTI DATA: Deskripsi Lokasi & Alamat -->
+        <p class="location-desc">
+          Berlokasi strategis di Jl. Melawai Raya No. 18. Cocok untuk singgah pagi sebelum beraktivitas, bekerja santai, maupun berkumpul sore hari.
+        </p>
+
+        <div id="pesan">
+          <h4 class="delivery-heading">Pesan dari Rumah atau Ikuti Kami:</h4>
+          <!-- GANTI DATA: Link GoFood, GrabFood, ShopeeFood, dan Instagram Anda -->
+          <div class="delivery-links">
+            <a href="#" target="_blank" class="delivery-badge">🟢 GoFood</a>
+            <a href="#" target="_blank" class="delivery-badge">🟢 GrabFood</a>
+            <a href="#" target="_blank" class="delivery-badge">🟠 ShopeeFood</a>
+            <a href="https://instagram.com" target="_blank" class="delivery-badge">📸 @kopirupa.id</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="map-card">
+        <!-- GANTI DATA: Ganti src iframe di bawah dengan kode Embed Google Maps lokasi kedai Anda -->
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.19123456789!2d106.798!3d-6.244!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwMTQnMzguNCJTIDEwNsKwNDcnNTIuOCJF!5e0!3m2!1sid!2sid!4v1700000000000" 
+          loading="lazy" 
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Peta Lokasi Kedai Kopi">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <div class="container">
+      <!-- GANTI DATA: Nama Kedai & Tahun -->
+      <div class="brand-logo footer-logo">☕ Kopi Rupa</div>
+      <p>Jl. Melawai Raya No. 18 • Buka Setiap Hari 08.00 – 22.00 WIB</p>
+      <p class="footer-copy">© 2026 Kopi Rupa. Hak Cipta Dilindungi.</p>
+    </div>
+  </footer>
+
+  <!-- ================= FLOATING WHATSAPP CTA ================= -->
+  <!-- GANTI DATA: Nomor WhatsApp (format 628xxx) -->
+  <a 
+    href="https://wa.me/6281234567890?text=Halo%20Kopi%20Rupa,%20saya%20mau%20tanya%20ketersediaan%20meja%20/%20pesan%20menu." 
+    target="_blank" 
+    class="floating-wa"
+    aria-label="Chat WhatsApp untuk Reservasi atau Order">
+    💬 Chat & Reservasi
+  </a>
+
+  <!-- Menghubungkan ke file JavaScript eksternal -->
+  <script src="index.js"></script>
+</body>
+</html>
